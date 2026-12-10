@@ -1,0 +1,15 @@
+Data Analyst
+
+About the role:
+Turn business questions into insight. You will analyse data, build dashboards and present findings to stakeholders.
+
+Requirements:
+- Bachelor's degree in Statistics, Mathematics, Computer Science or related field
+- 2+ years of experience in data analysis
+- Strong SQL and Python (Pandas) skills
+- Experience with data visualization tools such as Tableau or Power BI
+- Solid understanding of statistics
+
+Nice to have:
+- Experience with scikit-learn or predictive modelling
+- Excellent communication skills

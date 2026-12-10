@@ -1,0 +1,17 @@
+Full-Stack Developer
+
+About the role:
+Join our product team to build web applications used by thousands of recruiters every day.
+
+Requirements:
+- Bachelor's degree in Computer Science or equivalent
+- 2+ years of experience in web development
+- Proficiency in React and TypeScript
+- Experience building REST APIs with Python (FastAPI, Flask or Django)
+- Solid knowledge of SQL databases
+- Familiarity with Git and Docker
+
+Preferred:
+- Experience with Tailwind CSS
+- Experience with AWS
+- Experience with unit testing and CI/CD

@@ -1,0 +1,15 @@
+# Versions below are the ones the test-suite was run against (Python 3.12).
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+sqlalchemy==2.1.10
+pydantic==2.14.4
+python-multipart>=0.0.20
+pymupdf==2.2
+python-docx==1.2.0
+scikit-learn==1.10.0
+numpy==2.5.5
+# Not installed in the build sandbox (no HuggingFace access) - the engine falls back to TF-IDF if the model cannot load.
+sentence-transformers>=3.3
+pytest==9.2.0
+httpx==0.29.0
+reportlab==5.1.3

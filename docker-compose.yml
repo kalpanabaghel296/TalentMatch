@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DATABASE_URL: sqlite:////data/resume_matcher.db
+    volumes: [ "dbdata:/data" ]
+    ports: [ "8000:8000" ]
+  frontend:
+    build: ./frontend
+    depends_on: [ backend ]
+    ports: [ "8080:80" ]
+volumes:
+  dbdata:

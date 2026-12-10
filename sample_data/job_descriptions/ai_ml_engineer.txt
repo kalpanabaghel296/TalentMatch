@@ -1,0 +1,17 @@
+AI / Machine Learning Engineer
+
+About the role:
+We are looking for a Machine Learning Engineer to design, train and deploy models that power our recommendation and language products.
+
+Requirements:
+- Bachelor's degree in Computer Science or a related field
+- 3+ years of experience building machine learning systems
+- Strong Python and SQL skills
+- Experience with PyTorch or TensorFlow and scikit-learn
+- Experience with NLP or deep learning
+- Experience with model deployment, Docker and REST APIs
+
+Nice to have:
+- Experience with AWS or other cloud platforms
+- Knowledge of CI/CD and MLOps practices
+- Experience with FastAPI
